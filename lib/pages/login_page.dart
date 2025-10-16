@@ -1,7 +1,7 @@
 // lib/pages/login_page.dart
 import 'package:flutter/material.dart';
 import '../services/auth_service.dart';
-import 'home_page.dart'; // เดี๋ยวเราจะสร้างไฟล์นี้
+import 'book_list_page.dart'; // เดี๋ยวเราจะสร้างไฟล์นี้
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
@@ -41,7 +41,7 @@ class _LoginPageState extends State<LoginPage> {
         // ไปยังหน้า Home
         Navigator.pushReplacement(
           context,
-          MaterialPageRoute(builder: (context) => const HomePage()),
+          MaterialPageRoute(builder: (context) => const BookListPage()),
         );
       }
     } catch (e) {
